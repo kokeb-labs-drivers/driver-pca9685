@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-pca9685 authors
 /**
  * @file mock_pca9685.hpp
  * @brief Register model of the PCA9685 for the host tests, written from the data sheet alone, and

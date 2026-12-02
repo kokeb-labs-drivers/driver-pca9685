@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 The driver-pca9685 authors
+
 """Facts the PCA9685 figures read from the driver source, so that a figure fails to build instead of drifting.
 
 Not a figure (the leading underscore keeps it out of the build); the chip figures import it. Every helper raises

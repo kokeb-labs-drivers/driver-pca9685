@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 The driver-pca9685 authors
+
 """From a channel's registers to the pin: full OFF, full ON, the counter, sleep, INVRT, OUTDRV and OE.
 
 Reads: Left to right, what decides the level of output LEDn (tables 6, 7 and 11). The channel logic is off when

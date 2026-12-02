@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 The driver-pca9685 authors
 # A project outside the source tree that uses only the installed package:
 # find_package(pca9685) and pca9685::pca9685. Run by tests/check_install.cmake.
 cmake_minimum_required(VERSION 3.16)

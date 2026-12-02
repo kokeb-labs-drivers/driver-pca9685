@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-pca9685 authors
 /**
  * @file esp32_pca9685_port.hpp
  * @brief ESP-IDF ports for the PCA9685 driver: i2c_master for the bus, esp_rom delays, ESP_LOG for

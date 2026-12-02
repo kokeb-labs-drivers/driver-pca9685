@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-pca9685 authors
 /**
  * @file main.cpp
  * @brief The PCA9685 driver on your PC: start a simulated chip, fade an LED, centre a servo.

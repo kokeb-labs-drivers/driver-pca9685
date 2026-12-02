@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-pca9685 authors
 /**
  * @file test_version.cpp
  * @brief The version getters follow the generated pca9685_version.h, so they cannot drift from

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-pca9685 authors
 /**
  * @file test_failed_writes.cpp
  * @brief A write whose transfer failed may have taken effect, in whole or in part; a write the chip

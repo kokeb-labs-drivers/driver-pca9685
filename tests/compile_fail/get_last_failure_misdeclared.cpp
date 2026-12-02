@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-pca9685 authors
 /**
  * @file get_last_failure_misdeclared.cpp
  * @brief Must NOT compile: an optional GetLastFailure hook with the wrong signature is rejected,

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-pca9685 authors
 /**
  * @file mock_pca9685_bus.hpp
  * @brief I2C mock ports over the register model, with fault injection. The transaction decoding

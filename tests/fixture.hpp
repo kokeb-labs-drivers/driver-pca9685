@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-pca9685 authors
 /**
  * @file fixture.hpp
  * @brief A port and a driver over the register model, and what "off" means at a pin.
