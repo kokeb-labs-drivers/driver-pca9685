@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-pca9685 authors
 /**
  * @file log_not_noexcept.cpp
  * @brief Must NOT compile: an optional Log hook that is not noexcept is rejected, not ignored

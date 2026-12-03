@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-pca9685 authors
 /**
  * @file pca9685_basic_example.cpp
  * @brief Start the PCA9685 from the menuconfig values, fade LED0 up and down and sweep a servo on

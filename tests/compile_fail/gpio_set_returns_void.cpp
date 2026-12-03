@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-pca9685 authors
 /**
  * @file gpio_set_returns_void.cpp
  * @brief Must NOT compile: an optional hook with the wrong signature is rejected, not ignored.

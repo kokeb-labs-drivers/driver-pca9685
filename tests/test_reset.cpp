@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-pca9685 authors
 /**
  * @file test_reset.cpp
  * @brief Resets the chip goes through on its own (sections 7.5, 7.6), and that the driver never

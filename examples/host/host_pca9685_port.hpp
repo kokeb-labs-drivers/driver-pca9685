@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-pca9685 authors
 /**
  * @file host_pca9685_port.hpp
  * @brief The host port: the driver's bus hooks over a simulated PCA9685, so the example runs on any

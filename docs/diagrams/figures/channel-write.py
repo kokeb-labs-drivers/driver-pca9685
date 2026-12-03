@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 The driver-pca9685 authors
+
 """One channel write: a switch-on is four registers in one transfer, a switch-off one byte; what each outcome leaves.
 
 Reads: Top, the transfer the driver sends for a switch-on (SetDuty(), SetPulseWidthUs(), SetFullOn(), SetPwm()): the

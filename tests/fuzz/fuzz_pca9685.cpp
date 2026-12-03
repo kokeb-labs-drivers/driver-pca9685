@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-pca9685 authors
 /**
  * @file fuzz_pca9685.cpp
  * @brief Fuzz target: the driver over a bus and a chip whose behaviour the fuzzer controls, with
