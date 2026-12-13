@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-pca9685 authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file test_model.cpp
  * @brief The chip model against the data sheet, and its register map against the driver's

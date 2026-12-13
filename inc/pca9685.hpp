@@ -1,7 +1,7 @@
 /**
  * @file pca9685.hpp
  * @brief PCA9685 driver: the one header to include.
- * @copyright Copyright (c) 2026 The driver-pca9685 authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * @details
  * `pca9685::PCA9685<Port>` drives one NXP PCA9685 16-channel, 12-bit PWM controller through a

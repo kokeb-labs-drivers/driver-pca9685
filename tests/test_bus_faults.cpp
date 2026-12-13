@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-pca9685 authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file test_bus_faults.cpp
  * @brief Replies a stuck or floating line can produce are never data (handbook KB-CPP-116,

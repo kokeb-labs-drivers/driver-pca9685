@@ -1,7 +1,7 @@
 /**
  * @file pca9685_registers.hpp
  * @brief PCA9685 register map: addresses, bit fields and reset values (datasheet section 7.3).
- * @copyright Copyright (c) 2026 The driver-pca9685 authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * @details
  * Registers are 8 bits wide. The control register (the first byte after the address) points at

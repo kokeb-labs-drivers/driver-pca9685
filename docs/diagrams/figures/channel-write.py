@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 The driver-pca9685 authors
+# Copyright (c) 2026 Kokeb Labs
 
 """One channel write: a switch-on is four registers in one transfer, a switch-off one byte; what each outcome leaves.
 
