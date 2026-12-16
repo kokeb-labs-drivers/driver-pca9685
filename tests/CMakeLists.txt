@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 The driver-pca9685 authors
+# Copyright (c) 2026 Kokeb Labs
 # =============================================================================
 # PCA9685 driver: host tests
 # =============================================================================

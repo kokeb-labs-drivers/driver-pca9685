@@ -1,7 +1,7 @@
 /**
  * @file pca9685.ipp
  * @brief PCA9685 driver implementation, included by `pca9685.hpp`.
- * @copyright Copyright (c) 2026 The driver-pca9685 authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * Section, table and figure numbers refer to the NXP PCA9685 product data sheet, Rev. 4
  * (16 April 2015).

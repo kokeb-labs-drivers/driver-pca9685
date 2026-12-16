@@ -3,7 +3,7 @@
  * @file pca9685_i2c_interface.hpp
  * @brief The I2C port of the PCA9685 driver: the bus requirements, the CRTP base, the `I2cPort`
  * concept, the optional port hooks and the register framing.
- * @copyright Copyright (c) 2026 The driver-pca9685 authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * @details
  * The driver never calls an SDK. It calls hooks on a class you derive from

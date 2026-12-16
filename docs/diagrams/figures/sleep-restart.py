@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 The driver-pca9685 authors
+# Copyright (c) 2026 Kokeb Labs
 
 """Sleep, Wake() and SetPwmFrequency(): the data sheet's SLEEP and RESTART sequence, and the checks around it.
 

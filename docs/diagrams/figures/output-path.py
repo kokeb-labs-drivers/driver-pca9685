@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 The driver-pca9685 authors
+# Copyright (c) 2026 Kokeb Labs
 
 """From a channel's registers to the pin: full OFF, full ON, the counter, sleep, INVRT, OUTDRV and OE.
 

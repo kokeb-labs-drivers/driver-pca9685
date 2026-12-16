@@ -2,7 +2,7 @@
  * @file pca9685_types.hpp
  * @brief Public types of the PCA9685 driver: errors, `Result<T>`, channel values, configuration,
  * presets and the frequency and pulse-width arithmetic.
- * @copyright Copyright (c) 2026 The driver-pca9685 authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * @details
  * Everything here is plain data and `constexpr` arithmetic with no platform dependency, so

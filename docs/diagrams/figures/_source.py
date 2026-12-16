@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 The driver-pca9685 authors
+# Copyright (c) 2026 Kokeb Labs
 
 """Facts the PCA9685 figures read from the driver source, so that a figure fails to build instead of drifting.
 

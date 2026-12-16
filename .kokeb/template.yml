@@ -12,7 +12,7 @@ description: "C++20 driver for the NXP PCA9685 16-channel, 12-bit PWM controller
 include_root: null
 org: "kokeb-labs-drivers"
 repo: "driver-pca9685"
-author: "The driver-pca9685 authors"
+author: "Kokeb Labs"
 license: "MIT"
 datasheet: "https://www.nxp.com/docs/en/data-sheet/PCA9685.pdf"
 platforms: [host, esp32]

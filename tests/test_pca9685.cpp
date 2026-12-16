@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-pca9685 authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file test_pca9685.cpp
  * @brief The driver over the register model: start-up, channels, frequency, sleep and restart, OE
