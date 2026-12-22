@@ -203,6 +203,24 @@ Drawn from:
 
 - [`docs/model/i2c-topology.topology.yml`](../model/i2c-topology.topology.yml)
 
+## One channel write through the layers
+
+<!-- figure: one-call-through-the-layers -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="one-call-through-the-layers.dark.svg">
+  <img src="one-call-through-the-layers.svg"
+    alt="One call through the layers: your code calls SetPwm(), the core writes the channel's four registers
+    in one I2C transfer through your port and returns the result to your code.">
+</picture>
+<!-- /figure -->
+
+Hardware description: [`docs/model/one-call-through-the-layers.seq.yml`](../model/one-call-through-the-layers.seq.yml)
+
+Drawn from:
+
+- [`docs/model/one-call-through-the-layers.seq.yml`](../model/one-call-through-the-layers.seq.yml)
+- [`src/pca9685.ipp`](../../src/pca9685.ipp)
+
 ## From the registers to the pin
 
 <!-- figure: output-path -->

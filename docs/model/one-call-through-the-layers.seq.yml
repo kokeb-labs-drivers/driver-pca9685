@@ -1,0 +1,29 @@
+---
+# Model of the figure 'one-call-through-the-layers'. Edit this file; `kokeb-docs figures` draws it. Never edit the SVGs.
+# Drawn from src/pca9685.ipp: SetPwm(), applyOne(), switchOn() and writeChannels().
+kind: seq
+id: one-call-through-the-layers
+title: "One channel write through the layers"
+alt: >-
+  One call through the layers: your code calls SetPwm(), the core writes the channel's four registers in one I2C
+  transfer through your port and returns the result to your code.
+reads: >-
+  Participants, left to right: Your code, PCA9685<Port> and Your port. The steps run from top to bottom. Your code
+  sends SetPwm(channel, value) to PCA9685<Port>. A note over PCA9685<Port> and Your port says: a bad channel or value
+  is refused, nothing sent. PCA9685<Port> sends Write(addr, LEDn_ON_L + 4 bytes) to Your port. Your port returns true:
+  every byte acknowledged to PCA9685<Port>. A note over PCA9685<Port> and Your port says: the four registers change
+  together at the STOP. PCA9685<Port> returns Result<void>{Ok} to Your code.
+print: landscape
+sources:
+  - src/pca9685.ipp
+participants:
+  - {id: app, label: "Your code", tone: magenta}
+  - {id: core, label: "PCA9685<Port>", tone: green}
+  - {id: port, label: "Your port", tone: teal}
+steps:
+  - {from: app, to: core, label: "SetPwm(channel, value)"}
+  - {note: "a bad channel or value is refused, nothing sent", over: [core, port]}
+  - {from: core, to: port, label: "Write(addr, LEDn_ON_L + 4 bytes)"}
+  - {from: port, to: core, label: "true: every byte acknowledged", return: true}
+  - {note: "the four registers change together at the STOP", over: [core, port]}
+  - {from: core, to: app, label: "Result<void>{Ok}", return: true}

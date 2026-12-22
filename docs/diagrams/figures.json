@@ -129,6 +129,24 @@
     "twin": false,
     "font": ""
   },
+  "one-call-through-the-layers": {
+    "title": "One channel write through the layers",
+    "alt": "One call through the layers: your code calls SetPwm(), the core writes the channel's four registers in one I2C transfer through your port and returns the result to your code.",
+    "description": "Participants, left to right: Your code, PCA9685<Port> and Your port. The steps run from top to bottom. Your code sends SetPwm(channel, value) to PCA9685<Port>. A note over PCA9685<Port> and Your port says: a bad channel or value is refused, nothing sent. PCA9685<Port> sends Write(addr, LEDn_ON_L + 4 bytes) to Your port. Your port returns true: every byte acknowledged to PCA9685<Port>. A note over PCA9685<Port> and Your port says: the four registers change together at the STOP. PCA9685<Port> returns Result<void>{Ok} to Your code.",
+    "profile": "detail",
+    "width": 621,
+    "source": "docs/model/one-call-through-the-layers.seq.yml",
+    "sources": [
+      "docs/model/one-call-through-the-layers.seq.yml",
+      "src/pca9685.ipp"
+    ],
+    "kind": "seq",
+    "palette": 2,
+    "print": "landscape",
+    "adaptive": true,
+    "twin": false,
+    "font": ""
+  },
   "output-path": {
     "title": "From the registers to the pin",
     "alt": "Five stages left to right: full OFF, full ON and the counter decide the channel logic; sleep freezes it; INVRT and OUTDRV set the pin level; OE high replaces it with the OUTNE level; a table gives the off level per configuration.",
