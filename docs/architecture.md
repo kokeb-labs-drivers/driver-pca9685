@@ -35,6 +35,19 @@ How the driver is built: three layers, one of them yours, and what happens insid
 | Platform port | Your class | Bus bring-up and byte transfers, the delay, optionally OE, the failure reason and logging |
 | Kconfig layer | [`inc/pca9685_kconfig.hpp`](../inc/pca9685_kconfig.hpp) | Optional: a `Config` from ESP-IDF menuconfig |
 
+## One call through the layers
+
+The figure follows one `SetPwm()` call from your code through the driver and your I2C port to the chip.
+
+<!-- figure: one-call-through-the-layers -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="diagrams/one-call-through-the-layers.dark.svg">
+  <img src="diagrams/one-call-through-the-layers.svg"
+    alt="One call through the layers: your code calls SetPwm(), the core writes the channel's four registers
+    in one I2C transfer through your port and returns the result to your code.">
+</picture>
+<!-- /figure -->
+
 ## Start-up
 
 <!-- figure: start-up -->

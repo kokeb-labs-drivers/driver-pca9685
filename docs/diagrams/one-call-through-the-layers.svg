@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="621" height="447" viewBox="0 0 621 447" role="img" aria-labelledby="one-call-through-the-layers-title one-call-through-the-layers-desc" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<title id="one-call-through-the-layers-title">One channel write through the layers</title>
+<desc id="one-call-through-the-layers-desc">One call through the layers: your code calls SetPwm(), the core writes the channel's four registers in one I2C transfer through your port and returns the result to your code.</desc>
+<defs><marker id="one-call-through-the-layers-arrow-rail" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7C8798"/></marker></defs>
+<rect x="0.5" y="0.5" width="620" height="446" rx="16" fill="#FFFFFF" stroke="#E2E7EE"/>
+<text x="32" y="54.8" font-size="26" font-weight="700" fill="#0E1726">One channel write through the layers</text>
+<rect x="32" y="70.8" width="557" height="1" fill="#E2E7EE"/>
+<path d="M104.6 144.8 L104.6 450.8" fill="none" stroke="#738093" stroke-width="1.2" stroke-dasharray="5 5"/>
+<path d="M280.3 144.8 L280.3 450.8" fill="none" stroke="#738093" stroke-width="1.2" stroke-dasharray="5 5"/>
+<path d="M516.4 144.8 L516.4 450.8" fill="none" stroke="#738093" stroke-width="1.2" stroke-dasharray="5 5"/>
+<path d="M108.6 180.8 L276.3 180.8" fill="none" stroke="#7C8798" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#one-call-through-the-layers-arrow-rail)"/>
+<path d="M284.3 276.8 L512.4 276.8" fill="none" stroke="#7C8798" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#one-call-through-the-layers-arrow-rail)"/>
+<path d="M512.4 320.8 L284.3 320.8" fill="none" stroke="#7C8798" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#one-call-through-the-layers-arrow-rail)"/>
+<path d="M276.3 416.8 L108.6 416.8" fill="none" stroke="#7C8798" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#one-call-through-the-layers-arrow-rail)"/>
+<rect x="39.6" y="88.8" width="130" height="52" rx="10" fill="#FDF0FF" stroke="#A21CAF" stroke-width="1.4"/>
+<rect x="39.6" y="96.8" width="4" height="36" rx="2" fill="#A21CAF"/>
+<rect x="194.9" y="88.8" width="170.8" height="52" rx="10" fill="#EAF7EF" stroke="#15803D" stroke-width="1.4"/>
+<rect x="194.9" y="96.8" width="4" height="36" rx="2" fill="#15803D"/>
+<rect x="451.4" y="88.8" width="130" height="52" rx="10" fill="#E6F6F4" stroke="#0B7A72" stroke-width="1.4"/>
+<rect x="451.4" y="96.8" width="4" height="36" rx="2" fill="#0B7A72"/>
+<rect x="210.3" y="208.8" width="376.1" height="41" rx="10" fill="#FFF5E3" stroke="#F1CF93" stroke-width="1"/>
+<rect x="210.3" y="348.8" width="376.1" height="41" rx="10" fill="#FFF5E3" stroke="#F1CF93" stroke-width="1"/>
+<text x="107.6" y="119.3" font-size="15" font-weight="700" text-anchor="middle" fill="#86198F">Your code</text>
+<text x="283.3" y="119.3" font-size="15" font-weight="700" text-anchor="middle" fill="#14532D">PCA9685&lt;Port&gt;</text>
+<text x="519.4" y="119.3" font-size="15" font-weight="700" text-anchor="middle" fill="#0B5F59">Your port</text>
+<rect x="112.6" y="156.8" width="159.7" height="20" rx="10" fill="#FFFFFF"/>
+<text x="192.5" y="171.1" font-size="12" font-weight="500" text-anchor="middle" fill="#566070">SetPwm(channel, value)</text>
+<text x="224.3" y="233.9" font-size="13" fill="#8A3C0B">a bad channel or value is refused, nothing sent</text>
+<rect x="288.3" y="252.8" width="220.1" height="20" rx="10" fill="#FFFFFF"/>
+<text x="398.4" y="267.1" font-size="12" font-weight="500" text-anchor="middle" fill="#566070">Write(addr, LEDn_ON_L + 4 bytes)</text>
+<rect x="297.8" y="296.8" width="201.2" height="20" rx="10" fill="#FFFFFF"/>
+<text x="398.4" y="311.1" font-size="12" font-weight="500" text-anchor="middle" fill="#566070">true: every byte acknowledged</text>
+<text x="224.3" y="373.9" font-size="13" fill="#8A3C0B">the four registers change together at the STOP</text>
+<rect x="132" y="392.8" width="120.9" height="20" rx="10" fill="#FFFFFF"/>
+<text x="192.5" y="407.1" font-size="12" font-weight="500" text-anchor="middle" fill="#566070">Result&lt;void&gt;{Ok}</text>
+</svg>
