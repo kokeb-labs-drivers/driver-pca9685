@@ -22,7 +22,7 @@
         
       
       
-      <link rel="icon" href="../assets/kokeb/favicon.svg">
+      <link rel="icon" href="../assets/kokeb/favicon-2.svg">
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.0">
     
     
@@ -77,13 +77,14 @@
 
     
   <link rel="stylesheet" href="../assets/kokeb/kokeb.css"><link rel="stylesheet" href="../assets/kokeb/kb-learn.css">
+  <link rel="stylesheet" href="../assets/kokeb/brand-2.css">
 
     
       
     
-    <link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/kokeb/inter-latin-wght-normal.woff2">
-  <link rel="stylesheet" media="print" onload="this.media='all'" href="../assets/kokeb/fonts.css">
-  <noscript><link rel="stylesheet" href="../assets/kokeb/fonts.css"></noscript>
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/kokeb/plex-sans-400.woff2">
+  <link rel="stylesheet" media="print" onload="this.media='all'" href="../assets/kokeb/fonts-2.css">
+  <noscript><link rel="stylesheet" href="../assets/kokeb/fonts-2.css"></noscript>
 
     
     <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
@@ -95,8 +96,7 @@
   
   
   
-  <meta name="theme-color" content="#0e1726" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#1b2140" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#0b0b0c">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Kokeb Labs">
   <meta property="og:title" content="Architecture - PCA9685 Driver">
@@ -153,9 +153,7 @@
   <nav class="md-header__inner md-grid" aria-label="Header">
     <a href=".." title="PCA9685 Driver" class="md-header__button md-logo" aria-label="PCA9685 Driver" data-md-component="logo">
       
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true" focusable="false" class="kb-mark">
-    <g transform="translate(1.28 1.28) scale(0.12000)"><path d="M232,66 Q265.29,246.71 446,280 Q265.29,313.29 232,494 Q198.71,313.29 18,280 Q198.71,246.71 232,66 Z" fill="#F4B942"/><path d="M386,38 Q399.69,112.31 474,126 Q399.69,139.69 386,214 Q372.31,139.69 298,126 Q372.31,112.31 386,38 Z" fill="#0E1726" stroke="#0E1726" stroke-width="24" stroke-linejoin="round"/><path d="M386,38 Q399.69,112.31 474,126 Q399.69,139.69 386,214 Q372.31,139.69 298,126 Q372.31,112.31 386,38 Z" fill="#D9773B"/></g>
-  </svg>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="8 28 476 476" aria-hidden="true" focusable="false" class="kb-mark"><path d="M232,66 Q265.29,246.71 446,280 Q265.29,313.29 232,494 Q198.71,313.29 18,280 Q198.71,246.71 232,66 Z" fill="#E8B84A"/><path d="M386,38 Q399.69,112.31 474,126 Q399.69,139.69 386,214 Q372.31,139.69 298,126 Q372.31,112.31 386,38 Z" fill="#F0CB6E"/></svg>
 
     </a>
     <label class="md-header__button md-icon" for="__drawer">
@@ -383,9 +381,7 @@
   <label class="md-nav__title" for="__drawer">
     <a href=".." title="PCA9685 Driver" class="md-nav__button md-logo" aria-label="PCA9685 Driver" data-md-component="logo">
       
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true" focusable="false" class="kb-mark">
-    <g transform="translate(1.28 1.28) scale(0.12000)"><path d="M232,66 Q265.29,246.71 446,280 Q265.29,313.29 232,494 Q198.71,313.29 18,280 Q198.71,246.71 232,66 Z" fill="#F4B942"/><path d="M386,38 Q399.69,112.31 474,126 Q399.69,139.69 386,214 Q372.31,139.69 298,126 Q372.31,112.31 386,38 Z" fill="#0E1726" stroke="#0E1726" stroke-width="24" stroke-linejoin="round"/><path d="M386,38 Q399.69,112.31 474,126 Q399.69,139.69 386,214 Q372.31,139.69 298,126 Q372.31,112.31 386,38 Z" fill="#D9773B"/></g>
-  </svg>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="8 28 476 476" aria-hidden="true" focusable="false" class="kb-mark"><path d="M232,66 Q265.29,246.71 446,280 Q265.29,313.29 232,494 Q198.71,313.29 18,280 Q198.71,246.71 232,66 Z" fill="#E8B84A"/><path d="M386,38 Q399.69,112.31 474,126 Q399.69,139.69 386,214 Q372.31,139.69 298,126 Q372.31,112.31 386,38 Z" fill="#F0CB6E"/></svg>
 
     </a>
     PCA9685 Driver
@@ -1057,7 +1053,7 @@
 <details class="kb-figure-desc">
 <summary>Figure description and sources</summary>
 <p>Top to bottom, each arrow is a call. Your application calls one object, whose public calls are listed from the umbrella header in inc/. The core turns each call into register reads and writes and hands them to the port contract (the CRTP base in inc/*_interface.hpp), which forwards them, at compile time, to the hooks of the port class you write; your port moves the bytes on the bus. The notes on the right say which layers stay the same on every MCU and which one you write. A library without a port contract has only the first two layers.</p>
-<p>Drawn from: <a href="https://github.com/kokeb-labs-drivers/driver-pca9685/blob/fb190f2557a5e7b2c26dea062b427ecf0f2086e4/inc/pca9685.hpp"><code>inc/pca9685.hpp</code></a> <code>public calls</code>; <a href="https://github.com/kokeb-labs-drivers/driver-pca9685/blob/fb190f2557a5e7b2c26dea062b427ecf0f2086e4/inc/pca9685_i2c_interface.hpp"><code>inc/pca9685_i2c_interface.hpp</code></a> <code>I2cInterface</code>; figure module <a href="https://github.com/kokeb-labs-drivers/driver-pca9685/blob/fb190f2557a5e7b2c26dea062b427ecf0f2086e4/docs/diagrams/figures/driver-layers.py"><code>docs/diagrams/figures/driver-layers.py</code></a>.</p>
+<p>Drawn from: <a href="https://github.com/kokeb-labs-drivers/driver-pca9685/blob/7d1ca585e18de0986994ed305b0874915ce2c6cb/inc/pca9685.hpp"><code>inc/pca9685.hpp</code></a> <code>public calls</code>; <a href="https://github.com/kokeb-labs-drivers/driver-pca9685/blob/7d1ca585e18de0986994ed305b0874915ce2c6cb/inc/pca9685_i2c_interface.hpp"><code>inc/pca9685_i2c_interface.hpp</code></a> <code>I2cInterface</code>; figure module <a href="https://github.com/kokeb-labs-drivers/driver-pca9685/blob/7d1ca585e18de0986994ed305b0874915ce2c6cb/docs/diagrams/figures/driver-layers.py"><code>docs/diagrams/figures/driver-layers.py</code></a>.</p>
 </details>
 <h2 id="layers">Layers<a class="headerlink" href="#layers" title="Permanent link">&para;</a></h2>
 <table>
@@ -1071,17 +1067,17 @@
 <tbody>
 <tr>
 <td>Core</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-pca9685/blob/fb190f2557a5e7b2c26dea062b427ecf0f2086e4/inc/pca9685.hpp"><code>inc/pca9685.hpp</code></a>, <a href="https://github.com/kokeb-labs-drivers/driver-pca9685/blob/fb190f2557a5e7b2c26dea062b427ecf0f2086e4/src/pca9685.ipp"><code>src/pca9685.ipp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-pca9685/blob/7d1ca585e18de0986994ed305b0874915ce2c6cb/inc/pca9685.hpp"><code>inc/pca9685.hpp</code></a>, <a href="https://github.com/kokeb-labs-drivers/driver-pca9685/blob/7d1ca585e18de0986994ed305b0874915ce2c6cb/src/pca9685.ipp"><code>src/pca9685.ipp</code></a></td>
 <td>Lifecycle, channels, frequency, sleep and restart, reset detection, the copy and its doubts, errors</td>
 </tr>
 <tr>
 <td>Types and registers</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-pca9685/blob/fb190f2557a5e7b2c26dea062b427ecf0f2086e4/inc/pca9685_types.hpp"><code>inc/pca9685_types.hpp</code></a>, <a href="https://github.com/kokeb-labs-drivers/driver-pca9685/blob/fb190f2557a5e7b2c26dea062b427ecf0f2086e4/inc/pca9685_registers.hpp"><code>inc/pca9685_registers.hpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-pca9685/blob/7d1ca585e18de0986994ed305b0874915ce2c6cb/inc/pca9685_types.hpp"><code>inc/pca9685_types.hpp</code></a>, <a href="https://github.com/kokeb-labs-drivers/driver-pca9685/blob/7d1ca585e18de0986994ed305b0874915ce2c6cb/inc/pca9685_registers.hpp"><code>inc/pca9685_registers.hpp</code></a></td>
 <td><code>Error</code>, <code>Result&lt;T&gt;</code>, <code>Pwm</code>, <code>Config</code> and presets, the frequency and pulse arithmetic; the register map</td>
 </tr>
 <tr>
 <td>Port contract</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-pca9685/blob/fb190f2557a5e7b2c26dea062b427ecf0f2086e4/inc/pca9685_i2c_interface.hpp"><code>inc/pca9685_i2c_interface.hpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-pca9685/blob/7d1ca585e18de0986994ed305b0874915ce2c6cb/inc/pca9685_i2c_interface.hpp"><code>inc/pca9685_i2c_interface.hpp</code></a></td>
 <td>The bus requirements, the CRTP base, <code>CtrlPin</code> and <code>GpioSignal</code>, the <code>I2cPort</code> concept, the optional hooks, the register framing</td>
 </tr>
 <tr>
@@ -1091,7 +1087,7 @@
 </tr>
 <tr>
 <td>Kconfig layer</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-pca9685/blob/fb190f2557a5e7b2c26dea062b427ecf0f2086e4/inc/pca9685_kconfig.hpp"><code>inc/pca9685_kconfig.hpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-pca9685/blob/7d1ca585e18de0986994ed305b0874915ce2c6cb/inc/pca9685_kconfig.hpp"><code>inc/pca9685_kconfig.hpp</code></a></td>
 <td>Optional: a <code>Config</code> from ESP-IDF menuconfig</td>
 </tr>
 </tbody>
@@ -1106,7 +1102,7 @@
 <details class="kb-figure-desc">
 <summary>Figure description and sources</summary>
 <p>Participants, left to right: Your code, PCA9685<Port> and Your port. The steps run from top to bottom. Your code sends SetPwm(channel, value) to PCA9685<Port>. A note over PCA9685<Port> and Your port says: a bad channel or value is refused, nothing sent. PCA9685<Port> sends Write(addr, LEDn_ON_L + 4 bytes) to Your port. Your port returns true: every byte acknowledged to PCA9685<Port>. A note over PCA9685<Port> and Your port says: the four registers change together at the STOP. PCA9685<Port> returns Result<void>{Ok} to Your code.</p>
-<p>Drawn from: <a href="../model/one-call-through-the-layers.seq.yml"><code>docs/model/one-call-through-the-layers.seq.yml</code></a>; <a href="https://github.com/kokeb-labs-drivers/driver-pca9685/blob/fb190f2557a5e7b2c26dea062b427ecf0f2086e4/src/pca9685.ipp"><code>src/pca9685.ipp</code></a>.</p>
+<p>Drawn from: <a href="../model/one-call-through-the-layers.seq.yml"><code>docs/model/one-call-through-the-layers.seq.yml</code></a>; <a href="https://github.com/kokeb-labs-drivers/driver-pca9685/blob/7d1ca585e18de0986994ed305b0874915ce2c6cb/src/pca9685.ipp"><code>src/pca9685.ipp</code></a>.</p>
 </details>
 <details class="kb-figure-steps">
 <summary>Step through this figure</summary>
@@ -1136,7 +1132,7 @@
 <details class="kb-figure-desc">
 <summary>Figure description and sources</summary>
 <p>Top to bottom on the left, the steps of the first EnsureInitialized() call; once it has succeeded a later call runs the reset check (one read) and returns Ok, or starts again at the top when the chip reset. The configuration and the address are checked before any I/O. Step 1 switches everything off whatever an earlier run left: OE high, then one-byte ALL_LED_OFF_H writes before and after MODE2, which sets OCH = 0 so the second one reaches the outputs at its STOP; all four are sent even when one fails. Step 2 reads MODE1, puts the chip to sleep with auto-increment on (EXTCLK by the two-write sequence when asked), writes PRE_SCALE, which only takes a write asleep, and the SUBADR1 reset sentinel. Step 3 is the identity check: the chip has no ID register, so MODE1, MODE2, SUBADR1 and PRE_SCALE must read back what was written and every channel full OFF. Step 4 wakes the oscillator, waits its start-up, runs the wake check (MODE1, MODE2, SUBADR1 and PRE_SCALE once more) and enables OE. Each card on the right is the error a step returns; after any failure the driver stays uninitialised and the next call starts at the top.</p>
-<p>Drawn from: <a href="https://github.com/kokeb-labs-drivers/driver-pca9685/blob/fb190f2557a5e7b2c26dea062b427ecf0f2086e4/src/pca9685.ipp"><code>src/pca9685.ipp</code></a> <code>EnsureInitialized, initialize, enterSafeState, configureClock, checkIdentity, wakeSequence, addressValid</code>; <a href="https://github.com/kokeb-labs-drivers/driver-pca9685/blob/fb190f2557a5e7b2c26dea062b427ecf0f2086e4/inc/pca9685_types.hpp"><code>inc/pca9685_types.hpp</code></a> <code>kMinI2cAddress, kMaxI2cAddress, kAllCallAddress, kOscillatorStartUs</code>; <a href="https://github.com/kokeb-labs-drivers/driver-pca9685/blob/fb190f2557a5e7b2c26dea062b427ecf0f2086e4/inc/pca9685_registers.hpp"><code>inc/pca9685_registers.hpp</code></a> <code>kAllLedOffH, kLedFull</code>; figure module <a href="https://github.com/kokeb-labs-drivers/driver-pca9685/blob/fb190f2557a5e7b2c26dea062b427ecf0f2086e4/docs/diagrams/figures/start-up.py"><code>docs/diagrams/figures/start-up.py</code></a>.</p>
+<p>Drawn from: <a href="https://github.com/kokeb-labs-drivers/driver-pca9685/blob/7d1ca585e18de0986994ed305b0874915ce2c6cb/src/pca9685.ipp"><code>src/pca9685.ipp</code></a> <code>EnsureInitialized, initialize, enterSafeState, configureClock, checkIdentity, wakeSequence, addressValid</code>; <a href="https://github.com/kokeb-labs-drivers/driver-pca9685/blob/7d1ca585e18de0986994ed305b0874915ce2c6cb/inc/pca9685_types.hpp"><code>inc/pca9685_types.hpp</code></a> <code>kMinI2cAddress, kMaxI2cAddress, kAllCallAddress, kOscillatorStartUs</code>; <a href="https://github.com/kokeb-labs-drivers/driver-pca9685/blob/7d1ca585e18de0986994ed305b0874915ce2c6cb/inc/pca9685_registers.hpp"><code>inc/pca9685_registers.hpp</code></a> <code>kAllLedOffH, kLedFull</code>; figure module <a href="https://github.com/kokeb-labs-drivers/driver-pca9685/blob/7d1ca585e18de0986994ed305b0874915ce2c6cb/docs/diagrams/figures/start-up.py"><code>docs/diagrams/figures/start-up.py</code></a>.</p>
 </details>
 <h2 id="one-channel-write">One channel write<a class="headerlink" href="#one-channel-write" title="Permanent link">&para;</a></h2>
 <figure class="kb-figure">
@@ -1147,7 +1143,7 @@
 <details class="kb-figure-desc">
 <summary>Figure description and sources</summary>
 <p>Top, the transfer the driver sends for a switch-on (SetDuty(), SetPulseWidthUs(), SetFullOn(), SetPwm()): the control register LEDn_ON_L, then ON_L, ON_H, OFF_L and OFF_H, with auto-increment. With MODE2.OCH = 0, which the driver always keeps, the bytes reach the output together at the STOP. Below, the outcomes: an acknowledged transfer updates the driver's copy; a NACK part-way leaves the bytes before it stored and applied at the STOP, so the channel may hold old, new or mixed values and becomes unknown; an address NACK proves nothing arrived. The band at the bottom is the switch-off: one data byte, LEDn_OFF_H = 0x10, stored or not, and full OFF takes precedence, so a switch-off never makes a channel more active, even when it fails; it is sent whatever the driver doubts.</p>
-<p>Drawn from: <a href="https://github.com/kokeb-labs-drivers/driver-pca9685/blob/fb190f2557a5e7b2c26dea062b427ecf0f2086e4/src/pca9685.ipp"><code>src/pca9685.ipp</code></a> <code>applyOne, switchOn, switchOff, afterSwitchOff, writeChannels</code>; <a href="https://github.com/kokeb-labs-drivers/driver-pca9685/blob/fb190f2557a5e7b2c26dea062b427ecf0f2086e4/inc/pca9685_registers.hpp"><code>inc/pca9685_registers.hpp</code></a> <code>kLed0OnL, kBytesPerChannel, kLedFull</code>; figure module <a href="https://github.com/kokeb-labs-drivers/driver-pca9685/blob/fb190f2557a5e7b2c26dea062b427ecf0f2086e4/docs/diagrams/figures/channel-write.py"><code>docs/diagrams/figures/channel-write.py</code></a>.</p>
+<p>Drawn from: <a href="https://github.com/kokeb-labs-drivers/driver-pca9685/blob/7d1ca585e18de0986994ed305b0874915ce2c6cb/src/pca9685.ipp"><code>src/pca9685.ipp</code></a> <code>applyOne, switchOn, switchOff, afterSwitchOff, writeChannels</code>; <a href="https://github.com/kokeb-labs-drivers/driver-pca9685/blob/7d1ca585e18de0986994ed305b0874915ce2c6cb/inc/pca9685_registers.hpp"><code>inc/pca9685_registers.hpp</code></a> <code>kLed0OnL, kBytesPerChannel, kLedFull</code>; figure module <a href="https://github.com/kokeb-labs-drivers/driver-pca9685/blob/7d1ca585e18de0986994ed305b0874915ce2c6cb/docs/diagrams/figures/channel-write.py"><code>docs/diagrams/figures/channel-write.py</code></a>.</p>
 </details>
 <h2 id="sleep-wake-and-restart">Sleep, wake and restart<a class="headerlink" href="#sleep-wake-and-restart" title="Permanent link">&para;</a></h2>
 <figure class="kb-figure">
@@ -1158,7 +1154,7 @@
 <details class="kb-figure-desc">
 <summary>Figure description and sources</summary>
 <p>Left, the two ways to sleep. SleepMode::OutputsOff writes ALL_LED_OFF first (the orderly shutdown of section 7.3.1.1), so nothing is held and RESTART stays clear; SleepMode::HoldOutputs sleeps with the channels running, so RESTART sets and an output may hold its level while the oscillator is off. Both read MODE1 and MODE2 first, the reset check, before MODE1 is written from the driver's copy. Right, the wake: the reset check, MODE1 with SLEEP = 0, the oscillator start-up wait, then the wake check (MODE1, MODE2 and PRE_SCALE compared with the copy); when RESTART reads 1 it is written back as 1, which restarts the channels, and because that write clears SLEEP too the wake check runs once more. SetPwmFrequency() is a sleep, a PRE_SCALE write and read-back, and this wake. The band at the bottom says what a failed check leaves.</p>
-<p>Drawn from: <a href="https://github.com/kokeb-labs-drivers/driver-pca9685/blob/fb190f2557a5e7b2c26dea062b427ecf0f2086e4/src/pca9685.ipp"><code>src/pca9685.ipp</code></a> <code>Sleep, Wake, wakeSequence, completeWakeCheck, verifyRunning, SetPwmFrequency, changePrescale</code>; <a href="https://github.com/kokeb-labs-drivers/driver-pca9685/blob/fb190f2557a5e7b2c26dea062b427ecf0f2086e4/inc/pca9685_registers.hpp"><code>inc/pca9685_registers.hpp</code></a> <code>kMode1Sleep, kMode1Restart</code>; <a href="https://github.com/kokeb-labs-drivers/driver-pca9685/blob/fb190f2557a5e7b2c26dea062b427ecf0f2086e4/inc/pca9685_types.hpp"><code>inc/pca9685_types.hpp</code></a> <code>kOscillatorStartUs</code>; figure module <a href="https://github.com/kokeb-labs-drivers/driver-pca9685/blob/fb190f2557a5e7b2c26dea062b427ecf0f2086e4/docs/diagrams/figures/sleep-restart.py"><code>docs/diagrams/figures/sleep-restart.py</code></a>.</p>
+<p>Drawn from: <a href="https://github.com/kokeb-labs-drivers/driver-pca9685/blob/7d1ca585e18de0986994ed305b0874915ce2c6cb/src/pca9685.ipp"><code>src/pca9685.ipp</code></a> <code>Sleep, Wake, wakeSequence, completeWakeCheck, verifyRunning, SetPwmFrequency, changePrescale</code>; <a href="https://github.com/kokeb-labs-drivers/driver-pca9685/blob/7d1ca585e18de0986994ed305b0874915ce2c6cb/inc/pca9685_registers.hpp"><code>inc/pca9685_registers.hpp</code></a> <code>kMode1Sleep, kMode1Restart</code>; <a href="https://github.com/kokeb-labs-drivers/driver-pca9685/blob/7d1ca585e18de0986994ed305b0874915ce2c6cb/inc/pca9685_types.hpp"><code>inc/pca9685_types.hpp</code></a> <code>kOscillatorStartUs</code>; figure module <a href="https://github.com/kokeb-labs-drivers/driver-pca9685/blob/7d1ca585e18de0986994ed305b0874915ce2c6cb/docs/diagrams/figures/sleep-restart.py"><code>docs/diagrams/figures/sleep-restart.py</code></a>.</p>
 </details>
 <h2 id="the-output-path">The output path<a class="headerlink" href="#the-output-path" title="Permanent link">&para;</a></h2>
 <figure class="kb-figure">
@@ -1169,7 +1165,7 @@
 <details class="kb-figure-desc">
 <summary>Figure description and sources</summary>
 <p>Left to right, what decides the level of output LEDn (tables 6, 7 and 11). The channel logic is off when LEDn_OFF_H bit 4 is set, whatever else the registers hold; otherwise on when LEDn_ON_H bit 4 is set; otherwise asserted from the ON count to the OFF count of the 12-bit counter. Asleep, the oscillator is off and an output can be neither switched on nor off. INVRT inverts the logic while OE is low; OUTDRV makes a high level a driven high (totem pole) or high impedance (open drain). OE high replaces everything with the OUTNE level, which the driver sets to the level of a channel that is off. The table at the bottom gives that level for each configuration, and whether the reset state (not inverted, OUTNE = 00) is off for the load.</p>
-<p>Drawn from: <a href="https://github.com/kokeb-labs-drivers/driver-pca9685/blob/fb190f2557a5e7b2c26dea062b427ecf0f2086e4/inc/pca9685.hpp"><code>inc/pca9685.hpp</code></a> <code>OffLevelOutne, Mode2Value</code>; <a href="https://github.com/kokeb-labs-drivers/driver-pca9685/blob/fb190f2557a5e7b2c26dea062b427ecf0f2086e4/inc/pca9685_registers.hpp"><code>inc/pca9685_registers.hpp</code></a> <code>kOutneLow, kOutneHigh, kOutneHiZ, kLedFull</code>; <a href="https://github.com/kokeb-labs-drivers/driver-pca9685/blob/fb190f2557a5e7b2c26dea062b427ecf0f2086e4/src/pca9685.ipp"><code>src/pca9685.ipp</code></a> <code>applyOne</code>; figure module <a href="https://github.com/kokeb-labs-drivers/driver-pca9685/blob/fb190f2557a5e7b2c26dea062b427ecf0f2086e4/docs/diagrams/figures/output-path.py"><code>docs/diagrams/figures/output-path.py</code></a>.</p>
+<p>Drawn from: <a href="https://github.com/kokeb-labs-drivers/driver-pca9685/blob/7d1ca585e18de0986994ed305b0874915ce2c6cb/inc/pca9685.hpp"><code>inc/pca9685.hpp</code></a> <code>OffLevelOutne, Mode2Value</code>; <a href="https://github.com/kokeb-labs-drivers/driver-pca9685/blob/7d1ca585e18de0986994ed305b0874915ce2c6cb/inc/pca9685_registers.hpp"><code>inc/pca9685_registers.hpp</code></a> <code>kOutneLow, kOutneHigh, kOutneHiZ, kLedFull</code>; <a href="https://github.com/kokeb-labs-drivers/driver-pca9685/blob/7d1ca585e18de0986994ed305b0874915ce2c6cb/src/pca9685.ipp"><code>src/pca9685.ipp</code></a> <code>applyOne</code>; figure module <a href="https://github.com/kokeb-labs-drivers/driver-pca9685/blob/7d1ca585e18de0986994ed305b0874915ce2c6cb/docs/diagrams/figures/output-path.py"><code>docs/diagrams/figures/output-path.py</code></a>.</p>
 </details>
 <h2 id="design-choices">Design choices<a class="headerlink" href="#design-choices" title="Permanent link">&para;</a></h2>
 <ul>
@@ -1203,23 +1199,23 @@
 <tbody>
 <tr>
 <td>The public API</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-pca9685/blob/fb190f2557a5e7b2c26dea062b427ecf0f2086e4/inc/pca9685.hpp"><code>inc/pca9685.hpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-pca9685/blob/7d1ca585e18de0986994ed305b0874915ce2c6cb/inc/pca9685.hpp"><code>inc/pca9685.hpp</code></a></td>
 </tr>
 <tr>
 <td>How a call is implemented</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-pca9685/blob/fb190f2557a5e7b2c26dea062b427ecf0f2086e4/src/pca9685.ipp"><code>src/pca9685.ipp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-pca9685/blob/7d1ca585e18de0986994ed305b0874915ce2c6cb/src/pca9685.ipp"><code>src/pca9685.ipp</code></a></td>
 </tr>
 <tr>
 <td>Register addresses and bits</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-pca9685/blob/fb190f2557a5e7b2c26dea062b427ecf0f2086e4/inc/pca9685_registers.hpp"><code>inc/pca9685_registers.hpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-pca9685/blob/7d1ca585e18de0986994ed305b0874915ce2c6cb/inc/pca9685_registers.hpp"><code>inc/pca9685_registers.hpp</code></a></td>
 </tr>
 <tr>
 <td>The arithmetic and the configuration</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-pca9685/blob/fb190f2557a5e7b2c26dea062b427ecf0f2086e4/inc/pca9685_types.hpp"><code>inc/pca9685_types.hpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-pca9685/blob/7d1ca585e18de0986994ed305b0874915ce2c6cb/inc/pca9685_types.hpp"><code>inc/pca9685_types.hpp</code></a></td>
 </tr>
 <tr>
 <td>The port contract</td>
-<td><a href="https://github.com/kokeb-labs-drivers/driver-pca9685/blob/fb190f2557a5e7b2c26dea062b427ecf0f2086e4/inc/pca9685_i2c_interface.hpp"><code>inc/pca9685_i2c_interface.hpp</code></a></td>
+<td><a href="https://github.com/kokeb-labs-drivers/driver-pca9685/blob/7d1ca585e18de0986994ed305b0874915ce2c6cb/inc/pca9685_i2c_interface.hpp"><code>inc/pca9685_i2c_interface.hpp</code></a></td>
 </tr>
 </tbody>
 </table>
@@ -1376,6 +1372,11 @@
         }
         return (text ? text + ": table" : "Table") + ", scrolls sideways";
       }
+      function more(w) {
+        var rest = w.scrollWidth - w.clientWidth, left = Math.abs(w.scrollLeft);
+        w.classList.toggle("kb-more-left", rest > 1 && left > 1);
+        w.classList.toggle("kb-more-right", rest > 1 && left < rest - 1);
+      }
       function scrollable() {
         var wraps = document.querySelectorAll(".md-typeset__scrollwrap");
         for (var i = 0; i < wraps.length; i++) {
@@ -1389,6 +1390,7 @@
             w.removeAttribute("role");
             w.removeAttribute("aria-label");
           }
+          more(w);
         }
       }
       var timer = 0;
@@ -1396,6 +1398,10 @@
       scrollable();
       window.addEventListener("resize", later);
       window.addEventListener("load", later);
+      document.addEventListener("scroll", function (e) {
+        var w = e.target;
+        if (w.classList && w.classList.contains("md-typeset__scrollwrap")) { more(w); }
+      }, {capture: true, passive: true});
       if (window.MutationObserver) {
         new MutationObserver(later).observe(document.body, {childList: true, subtree: true});
       }
